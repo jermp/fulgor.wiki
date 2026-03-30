@@ -206,3 +206,11 @@ This is because the meta-colored index re-assignes identifiers to references to 
 
 In this case, the reference identifiers in the pseudoalignment output
 are consistent with the ones returned by the `print-filenames` tool.
+
+### Creating a new release
+To create a new release, just run
+```
+git tag vx.y.z
+git push origin vx.y.z
+```
+A GitHub action will automatically check that the version numbers inside the code match the version specified in the tag, generate the `vx.y.z.tar.gz` file, and load it to a pre-release.
